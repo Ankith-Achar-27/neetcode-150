@@ -2,11 +2,11 @@
 
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
-**Language:** Java
+**Language:** Python
 
 ### Progress
 
-**13 / 150 solved**
+**14 / 150 solved**
 
 ---
 
@@ -37,7 +37,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 # 3. Sliding Window — 6
 
 * [x] **121. Best Time to Buy and Sell Stock** — Easy
-* [ ] **3. Longest Substring Without Repeating Characters** — Medium
+* [x] **3. Longest Substring Without Repeating Characters** — Medium
 * [ ] **424. Longest Repeating Character Replacement** — Medium
 * [ ] **567. Permutation in String** — Medium
 * [ ] **76. Minimum Window Substring** — Hard
