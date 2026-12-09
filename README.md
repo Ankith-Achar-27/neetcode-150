@@ -4,9 +4,6 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python
 
-### Progress
-
-**14 / 150 solved**
 
 ---
 
@@ -14,30 +11,30 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 
 * [x] **217. Contains Duplicate** — Easy
 * [x] **242. Valid Anagram** — Easy
-* [x] **1. Two Sum** — Easy
-* [x] **49. Group Anagrams** — Medium
-* [x] **347. Top K Frequent Elements** — Medium
-* [x] **271. Encode and Decode Strings** — Medium
-* [x] **238. Product of Array Except Self** — Medium
+* [ ] **1. Two Sum** — Easy
+* [ ] **49. Group Anagrams** — Medium
+* [ ] **347. Top K Frequent Elements** — Medium
+* [ ] **271. Encode and Decode Strings** — Medium
+* [ ] **238. Product of Array Except Self** — Medium
 * [ ] **36. Valid Sudoku** — Medium
-* [x] **128. Longest Consecutive Sequence** — Medium
+* [ ] **128. Longest Consecutive Sequence** — Medium
 
 ---
 
 # 2. Two Pointers — 5
 
-* [x] **125. Valid Palindrome** — Easy
-* [x] **167. Two Sum II - Input Array Is Sorted** — Medium
-* [x] **15. 3Sum** — Medium
-* [x] **11. Container With Most Water** — Medium
+* [ ] **125. Valid Palindrome** — Easy
+* [ ] **167. Two Sum II - Input Array Is Sorted** — Medium
+* [ ] **15. 3Sum** — Medium
+* [ ] **11. Container With Most Water** — Medium
 * [ ] **42. Trapping Rain Water** — Hard
 
 ---
 
 # 3. Sliding Window — 6
 
-* [x] **121. Best Time to Buy and Sell Stock** — Easy
-* [x] **3. Longest Substring Without Repeating Characters** — Medium
+* [ ] **121. Best Time to Buy and Sell Stock** — Easy
+* [ ] **3. Longest Substring Without Repeating Characters** — Medium
 * [ ] **424. Longest Repeating Character Replacement** — Medium
 * [ ] **567. Permutation in String** — Medium
 * [ ] **76. Minimum Window Substring** — Hard
