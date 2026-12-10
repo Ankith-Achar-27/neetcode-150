@@ -13,7 +13,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 * [x] **242. Valid Anagram** — Easy
 * [x] **1. Two Sum** — Easy
 * [x] **49. Group Anagrams** — Medium
-* [ ] **347. Top K Frequent Elements** — Medium
+* [x] **347. Top K Frequent Elements** — Medium
 * [ ] **271. Encode and Decode Strings** — Medium
 * [ ] **238. Product of Array Except Self** — Medium
 * [ ] **36. Valid Sudoku** — Medium
