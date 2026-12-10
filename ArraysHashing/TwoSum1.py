@@ -5,12 +5,12 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
-        dict = {}
+        seen = {}
         for i,num in enumerate(nums):
-            if target - num in dict:
-                return [dict[target-num],i]
+            if target - num in seen:
+                return [seen[target-num],i]
             else:
-                dict[num] = i
+                seen[num] = i
         return []
 
 solution = Solution()
