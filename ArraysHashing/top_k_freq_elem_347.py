@@ -1,10 +1,5 @@
-class Solution(object):
-    def topKFrequent(self, nums, k):
-        """
-        :type nums: List[int]
-        :type k: int
-        :rtype: List[int]
-        """
+class Solution:
+    def topKFrequent(self, nums: list[int], k: int) -> list[int]:
         ans = []
         freq = {}
 
@@ -17,8 +12,6 @@ class Solution(object):
             del freq[max_key]
 
         return ans
-
-
 
 solution = Solution()
 print(f"Test case 1: {solution.topKFrequent([1,1,1,2,2,3],2)}")

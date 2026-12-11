@@ -1,16 +1,5 @@
-class Solution(object):
-    def isAnagram(self, s, t):
-        """
-        :type s: str
-        :type t: str
-        :rtype: bool
-        """
-        # Approach 1:
-        # if len(s) != len(t):
-        #     return False
-        # return sorted(s) == sorted(t)
-
-        # Approach 2:
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
         freq = {}
 
         for char in s:
