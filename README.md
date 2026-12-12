@@ -24,7 +24,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 # 2. Two Pointers — 5
 
 * [x] **125. Valid Palindrome** — Easy
-* [ ] **167. Two Sum II - Input Array Is Sorted** — Medium
+* [x] **167. Two Sum II - Input Array Is Sorted** — Medium
 * [ ] **15. 3Sum** — Medium
 * [ ] **11. Container With Most Water** — Medium
 * [ ] **42. Trapping Rain Water** — Hard
