@@ -4,6 +4,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python
 
+**Progress:** **09/150**
 
 ---
 
@@ -25,7 +26,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 
 * [x] **125. Valid Palindrome** — Easy
 * [x] **167. Two Sum II - Input Array Is Sorted** — Medium
-* [ ] **15. 3Sum** — Medium
+* [x] **15. 3Sum** — Medium
 * [ ] **11. Container With Most Water** — Medium
 * [ ] **42. Trapping Rain Water** — Hard
 
