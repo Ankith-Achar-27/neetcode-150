@@ -3,7 +3,7 @@
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python 3  
-**Progress:** **10/150**
+**Progress:** **11/150**
 
 ---
 
@@ -17,7 +17,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [ ] **271. Encode and Decode Strings** — Medium
 - [x] **238. Product of Array Except Self** — Medium
 - [ ] **36. Valid Sudoku** — Medium
-- [ ] **128. Longest Consecutive Sequence** — Medium
+- [x] **128. Longest Consecutive Sequence** — Medium
 
 ## 2. Two Pointers — 5
 
