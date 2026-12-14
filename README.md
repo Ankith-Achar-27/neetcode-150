@@ -2,248 +2,213 @@
 
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
-**Language:** Python
-
-**Progress:** **09/150**
-
----
-
-# 1. Arrays & Hashing — 9
-
-* [x] **217. Contains Duplicate** — Easy
-* [x] **242. Valid Anagram** — Easy
-* [x] **1. Two Sum** — Easy
-* [x] **49. Group Anagrams** — Medium
-* [x] **347. Top K Frequent Elements** — Medium
-* [ ] **271. Encode and Decode Strings** — Medium
-* [x] **238. Product of Array Except Self** — Medium
-* [ ] **36. Valid Sudoku** — Medium
-* [ ] **128. Longest Consecutive Sequence** — Medium
+**Language:** Python 3  
+**Progress:** **10/150**
 
 ---
 
-# 2. Two Pointers — 5
+## 1. Arrays & Hashing — 9
 
-* [x] **125. Valid Palindrome** — Easy
-* [x] **167. Two Sum II - Input Array Is Sorted** — Medium
-* [x] **15. 3Sum** — Medium
-* [ ] **11. Container With Most Water** — Medium
-* [ ] **42. Trapping Rain Water** — Hard
+- [x] **217. Contains Duplicate** — Easy
+- [x] **242. Valid Anagram** — Easy
+- [x] **1. Two Sum** — Easy
+- [x] **49. Group Anagrams** — Medium
+- [x] **347. Top K Frequent Elements** — Medium
+- [ ] **271. Encode and Decode Strings** — Medium
+- [x] **238. Product of Array Except Self** — Medium
+- [ ] **36. Valid Sudoku** — Medium
+- [ ] **128. Longest Consecutive Sequence** — Medium
 
----
+## 2. Two Pointers — 5
 
-# 3. Sliding Window — 6
+- [x] **125. Valid Palindrome** — Easy
+- [x] **167. Two Sum II - Input Array Is Sorted** — Medium
+- [x] **15. 3Sum** — Medium
+- [x] **11. Container With Most Water** — Medium
+- [ ] **42. Trapping Rain Water** — Hard
 
-* [ ] **121. Best Time to Buy and Sell Stock** — Easy
-* [ ] **3. Longest Substring Without Repeating Characters** — Medium
-* [ ] **424. Longest Repeating Character Replacement** — Medium
-* [ ] **567. Permutation in String** — Medium
-* [ ] **76. Minimum Window Substring** — Hard
-* [ ] **239. Sliding Window Maximum** — Hard
+## 3. Sliding Window — 6
 
----
+- [ ] **121. Best Time to Buy and Sell Stock** — Easy
+- [ ] **3. Longest Substring Without Repeating Characters** — Medium
+- [ ] **424. Longest Repeating Character Replacement** — Medium
+- [ ] **567. Permutation in String** — Medium
+- [ ] **76. Minimum Window Substring** — Hard
+- [ ] **239. Sliding Window Maximum** — Hard
 
-# 4. Stack — 6
+## 4. Stack — 6
 
-* [ ] **20. Valid Parentheses** — Easy
-* [ ] **155. Min Stack** — Medium
-* [ ] **150. Evaluate Reverse Polish Notation** — Medium
-* [ ] **22. Generate Parentheses** — Medium
-* [ ] **739. Daily Temperatures** — Medium
-* [ ] **853. Car Fleet** — Medium
+- [ ] **20. Valid Parentheses** — Easy
+- [ ] **155. Min Stack** — Medium
+- [ ] **150. Evaluate Reverse Polish Notation** — Medium
+- [ ] **22. Generate Parentheses** — Medium
+- [ ] **739. Daily Temperatures** — Medium
+- [ ] **853. Car Fleet** — Medium
 
----
+## 5. Binary Search — 7
 
-# 5. Binary Search — 7
+- [ ] **704. Binary Search** — Easy
+- [ ] **74. Search a 2D Matrix** — Medium
+- [ ] **875. Koko Eating Bananas** — Medium
+- [ ] **153. Find Minimum in Rotated Sorted Array** — Medium
+- [ ] **33. Search in Rotated Sorted Array** — Medium
+- [ ] **981. Time Based Key-Value Store** — Medium
+- [ ] **4. Median of Two Sorted Arrays** — Hard
 
-* [ ] **704. Binary Search** — Easy
-* [ ] **74. Search a 2D Matrix** — Medium
-* [ ] **875. Koko Eating Bananas** — Medium
-* [ ] **153. Find Minimum in Rotated Sorted Array** — Medium
-* [ ] **33. Search in Rotated Sorted Array** — Medium
-* [ ] **981. Time Based Key-Value Store** — Medium
-* [ ] **4. Median of Two Sorted Arrays** — Hard
+## 6. Linked List — 11
 
----
+- [ ] **206. Reverse Linked List** — Easy
+- [ ] **21. Merge Two Sorted Lists** — Easy
+- [ ] **143. Reorder List** — Medium
+- [ ] **19. Remove Nth Node From End of List** — Medium
+- [ ] **138. Copy List with Random Pointer** — Medium
+- [ ] **2. Add Two Numbers** — Medium
+- [ ] **141. Linked List Cycle** — Easy
+- [ ] **142. Linked List Cycle II** — Medium
+- [ ] **287. Find the Duplicate Number** — Medium
+- [ ] **146. LRU Cache** — Medium
+- [ ] **23. Merge k Sorted Lists** — Hard
 
-# 6. Linked List — 11
+## 7. Trees — 15
 
-* [ ] **206. Reverse Linked List** — Easy
-* [ ] **21. Merge Two Sorted Lists** — Easy
-* [ ] **143. Reorder List** — Medium
-* [ ] **19. Remove Nth Node From End of List** — Medium
-* [ ] **138. Copy List with Random Pointer** — Medium
-* [ ] **2. Add Two Numbers** — Medium
-* [ ] **141. Linked List Cycle** — Easy
-* [ ] **142. Linked List Cycle II** — Medium
-* [ ] **287. Find the Duplicate Number** — Medium
-* [ ] **146. LRU Cache** — Medium
-* [ ] **23. Merge k Sorted Lists** — Hard
+- [ ] **226. Invert Binary Tree** — Easy
+- [ ] **104. Maximum Depth of Binary Tree** — Easy
+- [ ] **543. Diameter of Binary Tree** — Easy
+- [ ] **110. Balanced Binary Tree** — Easy
+- [ ] **100. Same Tree** — Easy
+- [ ] **572. Subtree of Another Tree** — Easy
+- [ ] **235. Lowest Common Ancestor of a Binary Search Tree** — Medium
+- [ ] **102. Binary Tree Level Order Traversal** — Medium
+- [ ] **199. Binary Tree Right Side View** — Medium
+- [ ] **1448. Count Good Nodes in Binary Tree** — Medium
+- [ ] **98. Validate Binary Search Tree** — Medium
+- [ ] **230. Kth Smallest Element in a BST** — Medium
+- [ ] **105. Construct Binary Tree from Preorder and Inorder Traversal** — Medium
+- [ ] **124. Binary Tree Maximum Path Sum** — Hard
+- [ ] **297. Serialize and Deserialize Binary Tree** — Hard
 
----
+## 8. Heap / Priority Queue — 7
 
-# 7. Trees — 15
+- [ ] **703. Kth Largest Element in a Stream** — Easy
+- [ ] **1046. Last Stone Weight** — Easy
+- [ ] **973. K Closest Points to Origin** — Medium
+- [ ] **215. Kth Largest Element in an Array** — Medium
+- [ ] **621. Task Scheduler** — Medium
+- [ ] **355. Design Twitter** — Medium
+- [ ] **295. Find Median from Data Stream** — Hard
 
-* [ ] **226. Invert Binary Tree** — Easy
-* [ ] **104. Maximum Depth of Binary Tree** — Easy
-* [ ] **543. Diameter of Binary Tree** — Easy
-* [ ] **110. Balanced Binary Tree** — Easy
-* [ ] **100. Same Tree** — Easy
-* [ ] **572. Subtree of Another Tree** — Easy
-* [ ] **235. Lowest Common Ancestor of a Binary Search Tree** — Medium
-* [ ] **102. Binary Tree Level Order Traversal** — Medium
-* [ ] **199. Binary Tree Right Side View** — Medium
-* [ ] **1448. Count Good Nodes in Binary Tree** — Medium
-* [ ] **98. Validate Binary Search Tree** — Medium
-* [ ] **230. Kth Smallest Element in a BST** — Medium
-* [ ] **105. Construct Binary Tree from Preorder and Inorder Traversal** — Medium
-* [ ] **124. Binary Tree Maximum Path Sum** — Hard
-* [ ] **297. Serialize and Deserialize Binary Tree** — Hard
+## 9. Backtracking — 10
 
----
+- [ ] **78. Subsets** — Medium
+- [ ] **39. Combination Sum** — Medium
+- [ ] **46. Permutations** — Medium
+- [ ] **90. Subsets II** — Medium
+- [ ] **40. Combination Sum II** — Medium
+- [ ] **79. Word Search** — Medium
+- [ ] **131. Palindrome Partitioning** — Medium
+- [ ] **17. Letter Combinations of a Phone Number** — Medium
+- [ ] **51. N-Queens** — Hard
+- [ ] **22. Generate Parentheses** — Medium
 
-# 8. Heap / Priority Queue — 7
+## 10. Tries — 3
 
-* [ ] **703. Kth Largest Element in a Stream** — Easy
-* [ ] **1046. Last Stone Weight** — Easy
-* [ ] **973. K Closest Points to Origin** — Medium
-* [ ] **215. Kth Largest Element in an Array** — Medium
-* [ ] **621. Task Scheduler** — Medium
-* [ ] **355. Design Twitter** — Medium
-* [ ] **295. Find Median from Data Stream** — Hard
+- [ ] **208. Implement Trie (Prefix Tree)** — Medium
+- [ ] **211. Design Add and Search Words Data Structure** — Medium
+- [ ] **212. Word Search II** — Hard
 
----
+## 11. Graphs — 13
 
-# 9. Backtracking — 10
+- [ ] **200. Number of Islands** — Medium
+- [ ] **695. Max Area of Island** — Medium
+- [ ] **133. Clone Graph** — Medium
+- [ ] **417. Pacific Atlantic Water Flow** — Medium
+- [ ] **130. Surrounded Regions** — Medium
+- [ ] **994. Rotting Oranges** — Medium
+- [ ] **286. Walls and Gates** — Medium
+- [ ] **207. Course Schedule** — Medium
+- [ ] **210. Course Schedule II** — Medium
+- [ ] **261. Graph Valid Tree** — Medium
+- [ ] **323. Number of Connected Components in an Undirected Graph** — Medium
+- [ ] **684. Redundant Connection** — Medium
+- [ ] **127. Word Ladder** — Hard
 
-* [ ] **78. Subsets** — Medium
-* [ ] **39. Combination Sum** — Medium
-* [ ] **46. Permutations** — Medium
-* [ ] **90. Subsets II** — Medium
-* [ ] **40. Combination Sum II** — Medium
-* [ ] **79. Word Search** — Medium
-* [ ] **131. Palindrome Partitioning** — Medium
-* [ ] **17. Letter Combinations of a Phone Number** — Medium
-* [ ] **51. N-Queens** — Hard
-* [ ] **22. Generate Parentheses** — Medium
+## 12. Advanced Graphs — 6
 
----
+- [ ] **332. Reconstruct Itinerary** — Hard
+- [ ] **1584. Min Cost to Connect All Points** — Medium
+- [ ] **743. Network Delay Time** — Medium
+- [ ] **778. Swim in Rising Water** — Hard
+- [ ] **787. Cheapest Flights Within K Stops** — Medium
+- [ ] **269. Alien Dictionary** — Hard
 
-# 10. Tries — 3
+## 13. 1-D Dynamic Programming — 12
 
-* [ ] **208. Implement Trie (Prefix Tree)** — Medium
-* [ ] **211. Design Add and Search Words Data Structure** — Medium
-* [ ] **212. Word Search II** — Hard
+- [ ] **70. Climbing Stairs** — Easy
+- [ ] **746. Min Cost Climbing Stairs** — Easy
+- [ ] **198. House Robber** — Medium
+- [ ] **213. House Robber II** — Medium
+- [ ] **5. Longest Palindromic Substring** — Medium
+- [ ] **647. Palindromic Substrings** — Medium
+- [ ] **91. Decode Ways** — Medium
+- [ ] **322. Coin Change** — Medium
+- [ ] **152. Maximum Product Subarray** — Medium
+- [ ] **139. Word Break** — Medium
+- [ ] **300. Longest Increasing Subsequence** — Medium
+- [ ] **416. Partition Equal Subset Sum** — Medium
 
----
+## 14. 2-D Dynamic Programming — 11
 
-# 11. Graphs — 13
+- [ ] **62. Unique Paths** — Medium
+- [ ] **1143. Longest Common Subsequence** — Medium
+- [ ] **309. Best Time to Buy and Sell Stock with Cooldown** — Medium
+- [ ] **518. Coin Change II** — Medium
+- [ ] **494. Target Sum** — Medium
+- [ ] **97. Interleaving String** — Medium
+- [ ] **329. Longest Increasing Path in a Matrix** — Hard
+- [ ] **115. Distinct Subsequences** — Hard
+- [ ] **72. Edit Distance** — Hard
+- [ ] **312. Burst Balloons** — Hard
+- [ ] **10. Regular Expression Matching** — Hard
 
-* [ ] **200. Number of Islands** — Medium
-* [ ] **695. Max Area of Island** — Medium
-* [ ] **133. Clone Graph** — Medium
-* [ ] **417. Pacific Atlantic Water Flow** — Medium
-* [ ] **130. Surrounded Regions** — Medium
-* [ ] **994. Rotting Oranges** — Medium
-* [ ] **286. Walls and Gates** — Medium
-* [ ] **207. Course Schedule** — Medium
-* [ ] **210. Course Schedule II** — Medium
-* [ ] **261. Graph Valid Tree** — Medium
-* [ ] **323. Number of Connected Components in an Undirected Graph** — Medium
-* [ ] **684. Redundant Connection** — Medium
-* [ ] **127. Word Ladder** — Hard
+## 15. Greedy — 8
 
----
+- [ ] **53. Maximum Subarray** — Medium
+- [ ] **55. Jump Game** — Medium
+- [ ] **45. Jump Game II** — Medium
+- [ ] **134. Gas Station** — Medium
+- [ ] **846. Hand of Straights** — Medium
+- [ ] **1899. Merge Triplets to Form Target Triplet** — Medium
+- [ ] **763. Partition Labels** — Medium
+- [ ] **678. Valid Parenthesis String** — Medium
 
-# 12. Advanced Graphs — 6
+## 16. Intervals — 6
 
-* [ ] **332. Reconstruct Itinerary** — Hard
-* [ ] **1584. Min Cost to Connect All Points** — Medium
-* [ ] **743. Network Delay Time** — Medium
-* [ ] **778. Swim in Rising Water** — Hard
-* [ ] **787. Cheapest Flights Within K Stops** — Medium
-* [ ] **269. Alien Dictionary** — Hard
+- [ ] **57. Insert Interval** — Medium
+- [ ] **56. Merge Intervals** — Medium
+- [ ] **435. Non-overlapping Intervals** — Medium
+- [ ] **252. Meeting Rooms** — Easy
+- [ ] **253. Meeting Rooms II** — Medium
+- [ ] **1851. Minimum Interval to Include Each Query** — Hard
 
----
+## 17. Math & Geometry — 8
 
-# 13. 1-D Dynamic Programming — 12
+- [ ] **48. Rotate Image** — Medium
+- [ ] **54. Spiral Matrix** — Medium
+- [ ] **73. Set Matrix Zeroes** — Medium
+- [ ] **202. Happy Number** — Easy
+- [ ] **66. Plus One** — Easy
+- [ ] **50. Pow(x, n)** — Medium
+- [ ] **43. Multiply Strings** — Medium
+- [ ] **201. Bitwise AND of Numbers Range** — Medium
 
-* [ ] **70. Climbing Stairs** — Easy
-* [ ] **1. Min Cost Climbing Stairs** — Easy
-* [ ] **198. House Robber** — Medium
-* [ ] **213. House Robber II** — Medium
-* [ ] **5. Longest Palindromic Substring** — Medium
-* [ ] **647. Palindromic Substrings** — Medium
-* [ ] **91. Decode Ways** — Medium
-* [ ] **322. Coin Change** — Medium
-* [ ] **152. Maximum Product Subarray** — Medium
-* [ ] **139. Word Break** — Medium
-* [ ] **300. Longest Increasing Subsequence** — Medium
-* [ ] **416. Partition Equal Subset Sum** — Medium
+## 18. Bit Manipulation — 7
 
----
-
-# 14. 2-D Dynamic Programming — 11
-
-* [ ] **62. Unique Paths** — Medium
-* [ ] **1143. Longest Common Subsequence** — Medium
-* [ ] **309. Best Time to Buy and Sell Stock with Cooldown** — Medium
-* [ ] **518. Coin Change II** — Medium
-* [ ] **494. Target Sum** — Medium
-* [ ] **97. Interleaving String** — Medium
-* [ ] **329. Longest Increasing Path in a Matrix** — Hard
-* [ ] **115. Distinct Subsequences** — Hard
-* [ ] **72. Edit Distance** — Hard
-* [ ] **312. Burst Balloons** — Hard
-* [ ] **10. Regular Expression Matching** — Hard
-
----
-
-# 15. Greedy — 8
-
-* [ ] **53. Maximum Subarray** — Medium
-* [ ] **55. Jump Game** — Medium
-* [ ] **45. Jump Game II** — Medium
-* [ ] **134. Gas Station** — Medium
-* [ ] **846. Hand of Straights** — Medium
-* [ ] **1899. Merge Triplets to Form Target Triplet** — Medium
-* [ ] **763. Partition Labels** — Medium
-* [ ] **678. Valid Parenthesis String** — Medium
-
----
-
-# 16. Intervals — 6
-
-* [ ] **57. Insert Interval** — Medium
-* [ ] **56. Merge Intervals** — Medium
-* [ ] **435. Non-overlapping Intervals** — Medium
-* [ ] **252. Meeting Rooms** — Easy
-* [ ] **253. Meeting Rooms II** — Medium
-* [ ] **1851. Minimum Interval to Include Each Query** — Hard
-
----
-
-# 17. Math & Geometry — 8
-
-* [ ] **48. Rotate Image** — Medium
-* [ ] **54. Spiral Matrix** — Medium
-* [ ] **73. Set Matrix Zeroes** — Medium
-* [ ] **202. Happy Number** — Easy
-* [ ] **66. Plus One** — Easy
-* [ ] **50. Pow(x, n)** — Medium
-* [ ] **43. Multiply Strings** — Medium
-* [ ] **201. Bitwise AND of Numbers Range** — Medium
-
----
-
-# 18. Bit Manipulation — 7
-
-* [ ] **136. Single Number** — Easy
-* [ ] **191. Number of 1 Bits** — Easy
-* [ ] **338. Counting Bits** — Easy
-* [ ] **190. Reverse Bits** — Easy
-* [ ] **268. Missing Number** — Easy
-* [ ] **371. Sum of Two Integers** — Medium
-* [ ] **7. Reverse Integer** — Medium
+- [ ] **136. Single Number** — Easy
+- [ ] **191. Number of 1 Bits** — Easy
+- [ ] **338. Counting Bits** — Easy
+- [ ] **190. Reverse Bits** — Easy
+- [ ] **268. Missing Number** — Easy
+- [ ] **371. Sum of Two Integers** — Medium
+- [ ] **7. Reverse Integer** — Medium
 
 ---
