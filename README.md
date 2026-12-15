@@ -3,7 +3,7 @@
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python 3  
-**Progress:** **11/150**
+**Progress:** **12/150**
 
 ---
 
@@ -29,7 +29,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 
 ## 3. Sliding Window — 6
 
-- [ ] **121. Best Time to Buy and Sell Stock** — Easy
+- [x] **121. Best Time to Buy and Sell Stock** — Easy
 - [ ] **3. Longest Substring Without Repeating Characters** — Medium
 - [ ] **424. Longest Repeating Character Replacement** — Medium
 - [ ] **567. Permutation in String** — Medium
