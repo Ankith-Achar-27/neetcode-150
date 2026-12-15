@@ -3,11 +3,11 @@
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python 3  
-**Progress:** **12/150**
+**Progress:** **13/150**
 
 ---
 
-## 1. Arrays & Hashing — 9
+## 1. Arrays & Hashing — (7/9)
 
 - [x] **217. Contains Duplicate** — Easy
 - [x] **242. Valid Anagram** — Easy
@@ -19,7 +19,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [ ] **36. Valid Sudoku** — Medium
 - [x] **128. Longest Consecutive Sequence** — Medium
 
-## 2. Two Pointers — 5
+## 2. Two Pointers — (4/5)
 
 - [x] **125. Valid Palindrome** — Easy
 - [x] **167. Two Sum II - Input Array Is Sorted** — Medium
@@ -27,10 +27,10 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [x] **11. Container With Most Water** — Medium
 - [ ] **42. Trapping Rain Water** — Hard
 
-## 3. Sliding Window — 6
+## 3. Sliding Window — (2/6)
 
 - [x] **121. Best Time to Buy and Sell Stock** — Easy
-- [ ] **3. Longest Substring Without Repeating Characters** — Medium
+- [x] **3. Longest Substring Without Repeating Characters** — Medium
 - [ ] **424. Longest Repeating Character Replacement** — Medium
 - [ ] **567. Permutation in String** — Medium
 - [ ] **76. Minimum Window Substring** — Hard
