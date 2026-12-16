@@ -3,7 +3,7 @@
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python 3  
-**Progress:** **13/150**
+**Progress:** **14/150**
 
 ---
 
@@ -27,12 +27,12 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [x] **11. Container With Most Water** — Medium
 - [ ] **42. Trapping Rain Water** — Hard
 
-## 3. Sliding Window — (2/6)
+## 3. Sliding Window — (3/6)
 
 - [x] **121. Best Time to Buy and Sell Stock** — Easy
 - [x] **3. Longest Substring Without Repeating Characters** — Medium
 - [ ] **424. Longest Repeating Character Replacement** — Medium
-- [ ] **567. Permutation in String** — Medium
+- [x] **567. Permutation in String** — Medium
 - [ ] **76. Minimum Window Substring** — Hard
 - [ ] **239. Sliding Window Maximum** — Hard
 
