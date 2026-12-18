@@ -3,7 +3,7 @@
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python 3  
-**Progress:** **14/150**
+**Progress:** **15/150**
 
 ---
 
@@ -45,9 +45,9 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [ ] **739. Daily Temperatures** — Medium
 - [ ] **853. Car Fleet** — Medium
 
-## 5. Binary Search — 7
+## 5. Binary Search — (01/07)
 
-- [ ] **704. Binary Search** — Easy
+- [x] **704. Binary Search** — Easy
 - [ ] **74. Search a 2D Matrix** — Medium
 - [ ] **875. Koko Eating Bananas** — Medium
 - [ ] **153. Find Minimum in Rotated Sorted Array** — Medium
