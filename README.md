@@ -3,11 +3,11 @@
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python 3  
-**Progress:** **15/150**
+**Progress:** **17/150**
 
 ---
 
-## 1. Arrays & Hashing — (7/9)
+## 1. Arrays & Hashing — (8/9)
 
 - [x] **217. Contains Duplicate** — Easy
 - [x] **242. Valid Anagram** — Easy
@@ -16,7 +16,7 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [x] **347. Top K Frequent Elements** — Medium
 - [ ] **271. Encode and Decode Strings** — Medium
 - [x] **238. Product of Array Except Self** — Medium
-- [ ] **36. Valid Sudoku** — Medium
+- [x] **36. Valid Sudoku** — Medium
 - [x] **128. Longest Consecutive Sequence** — Medium
 
 ## 2. Two Pointers — (4/5)
@@ -36,16 +36,16 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [ ] **76. Minimum Window Substring** — Hard
 - [ ] **239. Sliding Window Maximum** — Hard
 
-## 4. Stack — 6
+## 4. Stack — (1/6)
 
-- [ ] **20. Valid Parentheses** — Easy
+- [x] **20. Valid Parentheses** — Easy
 - [ ] **155. Min Stack** — Medium
 - [ ] **150. Evaluate Reverse Polish Notation** — Medium
 - [ ] **22. Generate Parentheses** — Medium
 - [ ] **739. Daily Temperatures** — Medium
 - [ ] **853. Car Fleet** — Medium
 
-## 5. Binary Search — (01/07)
+## 5. Binary Search — (1/07)
 
 - [x] **704. Binary Search** — Easy
 - [ ] **74. Search a 2D Matrix** — Medium
