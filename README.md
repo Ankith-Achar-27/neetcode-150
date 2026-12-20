@@ -3,7 +3,7 @@
 My structured DSA preparation using the **NeetCode 150** roadmap.
 
 **Language:** Python 3  
-**Progress:** **17/150**
+**Progress:** **19/150**
 
 ---
 
@@ -36,16 +36,16 @@ My structured DSA preparation using the **NeetCode 150** roadmap.
 - [ ] **76. Minimum Window Substring** — Hard
 - [ ] **239. Sliding Window Maximum** — Hard
 
-## 4. Stack — (1/6)
+## 4. Stack — (3/6)
 
 - [x] **20. Valid Parentheses** — Easy
-- [ ] **155. Min Stack** — Medium
-- [ ] **150. Evaluate Reverse Polish Notation** — Medium
+- [x] **155. Min Stack** — Medium
+- [x] **150. Evaluate Reverse Polish Notation** — Medium
 - [ ] **22. Generate Parentheses** — Medium
 - [ ] **739. Daily Temperatures** — Medium
 - [ ] **853. Car Fleet** — Medium
 
-## 5. Binary Search — (1/07)
+## 5. Binary Search — (1/7)
 
 - [x] **704. Binary Search** — Easy
 - [ ] **74. Search a 2D Matrix** — Medium
